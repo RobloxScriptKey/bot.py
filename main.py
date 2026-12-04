@@ -2,7 +2,7 @@ import telebot
 import requests
 from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 
-BOT_TOKEN = "8842489487:AAENcXqImzBy-sKFfH9p6l7Y_Jkteb6f1mM"
+BOT_TOKEN = "8842489487:AAFoPuyJ_xVrrnU2FmBCSYgHN51eAJ0pm44"
 SUBGRAM_KEY = "9bcffbde1d5ca72cf14f3d7d86a3dfe2b2f6eff3b625fb6f6440b5c2f0b828ee"
 CUSTOM_PASSWORD = "Пароль от кастомки: 4912"
 
